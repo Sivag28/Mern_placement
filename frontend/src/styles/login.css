@@ -1,0 +1,85 @@
+/* Full screen center */
+.login-container {
+  height: 100vh;
+  width: 100vw;  /* ✅ Full width */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* Card */
+.login-card {
+  background: #fff;
+  padding: 80px 50px;       /* ⬆ more padding */
+  border-radius: 20px;      /* ⬆ softer corners */
+  width: 450px;             /* ⬆ card width */
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+
+/* Title */
+.login-title {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Inputs & Dropdown */
+.login-input, .login-select {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.login-input:focus, .login-select:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 8px rgba(37,117,252,0.5);
+}
+
+/* Buttons */
+.login-btn, .register-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: bold;
+}
+
+/* Login button style */
+.login-btn {
+  background: #2575fc;
+  color: #fff;
+}
+.login-btn:hover {
+    background: #ddd;
+}
+
+/* Register button style */
+.register-btn {
+  background: #fb76a0;
+  color: #333;
+}
+.register-btn:hover {
+  background: #ddd;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
